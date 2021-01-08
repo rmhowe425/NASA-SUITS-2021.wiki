@@ -1,17 +1,17 @@
 # Summary of Suit Vitals app from Guanwen and Richard
 
-## 0.UI Basic
+## 0. UI Basic
 
 - color coding UI always display mini panel on the right or left top - voice control and cursor set up
 - Not blocking the view
 
-## 1.Receive Stream from the suit vital equipment and the base
+## 1. Receive Stream from the suit vital equipment and the base
 
 - color coding UI always display mini panel on the right or left top - voice control and cursor set up
 - Base setup with raspberry pi for the future test
 - Not blocking the view
 
-## 2.Monitor data and activate response with instruction windows (Emergency and Warning and continuous watch)
+## 2. Monitor data and activate response with instruction windows (Emergency and Warning and continuous watch)
 
 - Panel expand and minimize
 - Not blocking the view
@@ -19,7 +19,7 @@
 - Warning 
 - Continuous watch
 
-## 3.Analyze the data which is store in the database under corresponding situation
+## 3. Analyze the data which is store in the database under corresponding situation
 
 - TBD
 
