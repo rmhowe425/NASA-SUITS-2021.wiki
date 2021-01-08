@@ -6,9 +6,9 @@
 - Billboarding and tag-along 
 - Not blocking the view
 
-## 1. Receive Stream from the suit vital equipment and the base
+## 1. Receive Stream from the suit vital equipment (UIA) and the base (EVA)
 
-- color coding UI always display mini panel on the right or left top - voice control and cursor set up
+- Color coding UI always display mini panel on the right or left top - voice control and cursor set up
 - Base setup with raspberry pi for the future test
 - Not blocking the view
 
