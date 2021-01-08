@@ -2,7 +2,7 @@
 
 ## 0. UI Basic
 
-- Three color coding UI always display mini panel on the right or left top Tow-word voice control and cursor set up
+- Three color coding UI always display mini panel on the right or left top Two-words voice control and cursor set up
 - Billboarding and tag-along 
 - Not blocking the view
 
