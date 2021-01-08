@@ -2,7 +2,8 @@
 
 ## 0. UI Basic
 
-- color coding UI always display mini panel on the right or left top - voice control and cursor set up
+- Three color coding UI always display mini panel on the right or left top - voice control and cursor set up
+- Billboarding and tag-along 
 - Not blocking the view
 
 ## 1. Receive Stream from the suit vital equipment and the base
