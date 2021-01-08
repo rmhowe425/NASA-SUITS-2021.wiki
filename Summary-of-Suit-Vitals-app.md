@@ -5,11 +5,11 @@
 - UI -voice control and cursor set up
 - base setup for the test
 
-## 2.Monitor data and activate response
+## 2.Monitor data and activate response with instruction windows (Emergency and Warning and continuous watch)
 
 - Panel expand and minimize
 
-## 3.Analyze corresponding from the data 
+## 3.Analyze corresponding from the data which is store in the database
 
 -TBD
 
