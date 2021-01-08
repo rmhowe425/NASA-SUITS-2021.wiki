@@ -1,4 +1,4 @@
-# Test and Analysis Plan
+# Test, HCI and Analysis Plan
 
 What are the HCI principles?
 
