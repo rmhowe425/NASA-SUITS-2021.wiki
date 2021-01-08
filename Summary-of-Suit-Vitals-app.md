@@ -2,14 +2,16 @@
 
 ## 1.Receive Stream from the suit vital equipment and the base
 
-- UI -voice control and cursor set up
+- UI - voice control and cursor set up
 - Base setup with raspberry pi for the future test
+- Not blocking the view
 
 ## 2.Monitor data and activate response with instruction windows (Emergency and Warning and continuous watch)
 
 - Panel expand and minimize
+- Not blocking the view
 
-## 3.Analyze corresponding from the data which is store in the database
+## 3.Analyze the data which is store in the database under corresponding situation
 
 - TBD
 
