@@ -24,4 +24,8 @@
 
 - TBD
 
+## 4. Extra sensors adding
+
+- TBD
+
 
