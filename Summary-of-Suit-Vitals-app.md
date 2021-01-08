@@ -10,6 +10,9 @@
 
 - Panel expand and minimize
 - Not blocking the view
+- Emergency 
+- Warning 
+- Continuous watch
 
 ## 3.Analyze the data which is store in the database under corresponding situation
 
