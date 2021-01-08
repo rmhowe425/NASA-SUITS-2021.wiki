@@ -1,4 +1,4 @@
-# Summary of Suit Vitals app
+# Summary of Suit Vitals app from Guanwen and Richard
 
 ## 1.Stream receiving from the base
 
