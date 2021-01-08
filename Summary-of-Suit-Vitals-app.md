@@ -2,7 +2,7 @@
 
 ## 1.Receive Stream from the suit vital equipment and the base
 
-- UI - voice control and cursor set up
+- color coding UI always display mini panel on the right or left top - voice control and cursor set up
 - Base setup with raspberry pi for the future test
 - Not blocking the view
 
