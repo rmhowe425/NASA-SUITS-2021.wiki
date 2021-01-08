@@ -1,5 +1,10 @@
 # Summary of Suit Vitals app from Guanwen and Richard
 
+## 0.UI Basic
+
+- color coding UI always display mini panel on the right or left top - voice control and cursor set up
+- Not blocking the view
+
 ## 1.Receive Stream from the suit vital equipment and the base
 
 - color coding UI always display mini panel on the right or left top - voice control and cursor set up
