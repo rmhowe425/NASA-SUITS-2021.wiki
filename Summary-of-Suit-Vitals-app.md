@@ -1,7 +1,8 @@
 # Summary of Suit Vitals app from Guanwen and Richard
 
-## 0. UI Basic
+## 0. UI Basic Platform
 
+- Hololens 2 with Unity and Mixed Reality toolkit
 - Three color coding UI always display mini panel on the right or left top Two-words voice control and cursor set up
 - Billboarding and tag-along 
 - Not blocking the view
