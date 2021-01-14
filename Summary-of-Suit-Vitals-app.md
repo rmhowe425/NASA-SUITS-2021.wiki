@@ -22,10 +22,10 @@
 
 ## 3. Analyze the data which is store in the database under corresponding situation
 
-- TBD
+- Graph to show up the performance of each equipment and have a data to improve the current equipment as a feedback.
 
 ## 4. Extra sensors adding
 
-- TBD
+- We will consider to add some helpful sensor upon the SuitVital.
 
 
