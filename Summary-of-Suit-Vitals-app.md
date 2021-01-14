@@ -1,5 +1,7 @@
 # Summary of Suit Vitals app from Guanwen and Richard
 
+## https://docs.google.com/presentation/d/1WhUv7IqWb0IvabZBv34K76D1q-ktjhbVF7rkXLnJuAc/edit#slide=id.gb60ed3be64_0_65
+
 ## 0. UI Basic Platform
 
 - Hololens 2 with Unity and Mixed Reality toolkit
