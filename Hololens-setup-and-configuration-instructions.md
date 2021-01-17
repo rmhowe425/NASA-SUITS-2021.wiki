@@ -1,0 +1,5 @@
+Environment Setup Instructions for Hololens2:https://docs.microsoft.com/en-US/windows/mixed-reality/develop/unity/tutorials/mr-learning-base-01
+ 
+# Installed programs / dependencies
+* Unity Hub, Unity 2019.4.18f1(LTS): https://store.unity.com/download-nuo
+* Visual Studio 2019 Community (You can install this through Unity Hub)
